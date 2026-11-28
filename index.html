@@ -4,75 +4,91 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Mariam Tamer Ahmed — Business Administration</title>
-  <meta name="description" content="Mariam Tamer Ahmed — Business Administration student at Innovation University. Portfolio & CV in Marketing, Sales, E-Commerce & AI Productivity." />
+  <meta name="description" content="Interactive Portfolio & CV of Mariam Tamer Ahmed — Business Administration Student, E-Commerce Builder & AI Productivity Specialist." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #f8fafc;
-      --surface: #ffffff;
-      --surface-alt: #f1f5f9;
-      --text: #0f172a;
-      --text-muted: #475569;
-      --border: #e2e8f0;
-      --primary: #1e3a8a;
-      --accent: #b45309;
-      --accent-soft: rgba(180, 83, 9, 0.1);
-      --primary-soft: rgba(30, 58, 138, 0.08);
-      --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06);
-      --shadow-md: 0 12px 32px -12px rgba(15, 23, 42, 0.14);
-      --radius: 16px;
-      --font-en: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --bg: #fdf8f5;
+      --bg-mesh-1: rgba(232, 180, 194, 0.28);
+      --bg-mesh-2: rgba(212, 163, 115, 0.20);
+      --surface: rgba(255, 255, 255, 0.90);
+      --surface-solid: #ffffff;
+      --surface-soft: #f9eff2;
+      --text: #23161b;
+      --text-muted: #67525b;
+      --border: #ecd9e0;
+      --primary: #7c2448;
+      --primary-2: #a83c66;
+      --accent: #b87a4b;
+      --accent-soft: rgba(184, 122, 75, 0.13);
+      --primary-soft: rgba(124, 36, 72, 0.09);
+      --shadow-sm: 0 4px 14px rgba(124, 36, 72, 0.06);
+      --shadow-md: 0 20px 45px -18px rgba(124, 36, 72, 0.18);
+      --radius: 22px;
+      --font-display: 'Cormorant Garamond', Georgia, serif;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
       --font-ar: 'Cairo', 'Segoe UI', Tahoma, sans-serif;
     }
 
     [data-theme="dark"] {
-      --bg: #0b1120;
-      --surface: #111827;
-      --surface-alt: #1e293b;
-      --text: #f8fafc;
-      --text-muted: #94a3b8;
-      --border: #1e293b;
-      --primary: #60a5fa;
-      --accent: #f59e0b;
-      --accent-soft: rgba(245, 158, 11, 0.14);
-      --primary-soft: rgba(96, 165, 250, 0.12);
-      --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.35);
-      --shadow-md: 0 14px 34px -12px rgba(0, 0, 0, 0.55);
+      --bg: #140c11;
+      --bg-mesh-1: rgba(168, 60, 102, 0.22);
+      --bg-mesh-2: rgba(196, 138, 90, 0.14);
+      --surface: rgba(31, 20, 26, 0.90);
+      --surface-solid: #1f141a;
+      --surface-soft: #2c1c24;
+      --text: #fbf4f6;
+      --text-muted: #c8b2bc;
+      --border: #3c2631;
+      --primary: #f08ab0;
+      --primary-2: #d86b94;
+      --accent: #e0ad80;
+      --accent-soft: rgba(224, 173, 128, 0.15);
+      --primary-soft: rgba(240, 138, 176, 0.14);
+      --shadow-sm: 0 4px 16px rgba(0, 0, 0, 0.35);
+      --shadow-md: 0 22px 48px -18px rgba(0, 0, 0, 0.65);
     }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
 
     body {
-      font-family: var(--font-en);
-      background: var(--bg);
+      font-family: var(--font-sans);
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(circle at 10% 8%, var(--bg-mesh-1), transparent 38%),
+        radial-gradient(circle at 90% 18%, var(--bg-mesh-2), transparent 36%),
+        radial-gradient(circle at 75% 85%, var(--bg-mesh-1), transparent 42%);
+      background-attachment: fixed;
       color: var(--text);
       line-height: 1.65;
-      transition: background 0.25s ease, color 0.25s ease;
-      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+      transition: background-color 0.3s ease, color 0.3s ease;
     }
 
     html[dir="rtl"] body {
       font-family: var(--font-ar);
     }
 
-    a {
-      color: inherit;
-      text-decoration: none;
+    a { color: inherit; text-decoration: none; }
+
+    /* Scroll Progress Bar */
+    .scroll-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3px;
+      width: 0%;
+      background: linear-gradient(90deg, var(--primary), var(--accent));
+      z-index: 120;
+      transition: width 0.1s linear;
     }
 
     .container {
       width: 100%;
-      max-width: 1040px;
+      max-width: 1080px;
       margin: 0 auto;
       padding: 0 20px;
     }
@@ -81,9 +97,10 @@
     .navbar {
       position: sticky;
       top: 0;
-      z-index: 50;
-      backdrop-filter: blur(14px);
-      background: color-mix(in srgb, var(--surface) 86%, transparent);
+      z-index: 60;
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      background: color-mix(in srgb, var(--surface-solid) 78%, transparent);
       border-bottom: 1px solid var(--border);
     }
 
@@ -91,42 +108,52 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      height: 68px;
+      height: 70px;
       gap: 14px;
     }
 
     .brand {
       display: flex;
       align-items: center;
-      gap: 10px;
+      gap: 12px;
       font-weight: 800;
-      font-size: 1.02rem;
-      letter-spacing: -0.02em;
+      font-size: 1rem;
     }
 
-    .brand-badge {
-      width: 36px;
-      height: 36px;
-      border-radius: 10px;
+    .monogram {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
       background: linear-gradient(135deg, var(--primary), var(--accent));
       color: #fff;
       display: grid;
       place-items: center;
-      font-weight: 800;
-      font-size: 0.88rem;
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      box-shadow: 0 6px 16px rgba(124, 36, 72, 0.25);
       flex-shrink: 0;
     }
 
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 22px;
-      font-size: 0.92rem;
-      font-weight: 600;
-      color: var(--text-muted);
+      gap: 8px;
     }
 
-    .nav-links a:hover {
+    .nav-links a {
+      padding: 7px 13px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      transition: all 0.2s ease;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      background: var(--primary-soft);
       color: var(--primary);
     }
 
@@ -136,14 +163,14 @@
       gap: 8px;
     }
 
-    .icon-btn {
+    .pill-btn {
       border: 1px solid var(--border);
-      background: var(--surface);
+      background: var(--surface-solid);
       color: var(--text);
-      border-radius: 10px;
-      padding: 7px 12px;
+      border-radius: 999px;
+      padding: 7px 14px;
       font-family: inherit;
-      font-size: 0.85rem;
+      font-size: 0.84rem;
       font-weight: 700;
       cursor: pointer;
       display: inline-flex;
@@ -152,178 +179,287 @@
       transition: all 0.2s ease;
     }
 
-    .icon-btn:hover {
+    .pill-btn:hover {
       border-color: var(--primary);
       color: var(--primary);
+      transform: translateY(-1px);
     }
 
-    .menu-toggle {
-      display: none;
-    }
+    .menu-toggle { display: none; }
 
     /* Hero */
     .hero {
-      padding: 48px 0 24px;
+      padding: 42px 0 24px;
     }
 
-    .hero-card {
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 0.85fr;
+      gap: 22px;
+      align-items: stretch;
+    }
+
+    .hero-main,
+    .hero-side {
       background: var(--surface);
+      backdrop-filter: blur(14px);
       border: 1px solid var(--border);
-      border-radius: 24px;
-      padding: 40px;
+      border-radius: 28px;
+      padding: 38px;
       box-shadow: var(--shadow-md);
       position: relative;
       overflow: hidden;
     }
 
-    .hero-card::before {
+    .hero-main::after {
       content: "";
       position: absolute;
-      inset-inline-end: -70px;
-      top: -70px;
-      width: 240px;
-      height: 240px;
+      width: 260px;
+      height: 260px;
       border-radius: 50%;
       background: radial-gradient(circle, var(--primary-soft), transparent 70%);
+      inset-inline-end: -70px;
+      top: -70px;
       pointer-events: none;
     }
 
-    .hero-tag {
+    .status-pill {
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      padding: 6px 14px;
+      padding: 7px 14px;
       border-radius: 999px;
-      background: var(--accent-soft);
-      color: var(--accent);
-      font-size: 0.82rem;
-      font-weight: 700;
-      margin-bottom: 16px;
-    }
-
-    .hero-title {
-      font-size: clamp(1.95rem, 4.5vw, 2.9rem);
-      font-weight: 800;
-      line-height: 1.15;
-      letter-spacing: -0.03em;
-      margin-bottom: 8px;
-    }
-
-    .hero-subtitle {
-      font-size: clamp(1.02rem, 2.2vw, 1.24rem);
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
       color: var(--primary);
+      font-size: 0.8rem;
       font-weight: 700;
-      margin-bottom: 14px;
-    }
-
-    .hero-meta {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px 18px;
-      font-size: 0.9rem;
-      color: var(--text-muted);
       margin-bottom: 18px;
     }
 
-    .hero-meta span,
-    .hero-meta a {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
+    .pulse-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--primary);
+      box-shadow: 0 0 0 0 rgba(124, 36, 72, 0.5);
+      animation: pulse 2s infinite;
     }
 
-    .hero-meta a:hover {
+    @keyframes pulse {
+      0% { box-shadow: 0 0 0 0 rgba(168, 60, 102, 0.55); }
+      70% { box-shadow: 0 0 0 9px rgba(168, 60, 102, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(168, 60, 102, 0); }
+    }
+
+    .hero-name {
+      font-family: var(--font-display);
+      font-size: clamp(2.35rem, 5vw, 3.6rem);
+      font-weight: 700;
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+      margin-bottom: 10px;
+    }
+
+    html[dir="rtl"] .hero-name {
+      font-family: var(--font-ar);
+      font-weight: 800;
+    }
+
+    .hero-rotator {
+      font-size: 1.12rem;
+      font-weight: 700;
       color: var(--primary);
+      min-height: 30px;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
     }
 
-    .hero-desc {
-      max-width: 72ch;
+    .rotator-word {
+      display: inline-block;
+      transition: opacity 0.25s ease, transform 0.25s ease;
+    }
+
+    .rotator-word.fade {
+      opacity: 0;
+      transform: translateY(6px);
+    }
+
+    .hero-summary {
       color: var(--text-muted);
-      font-size: 1rem;
-      margin-bottom: 26px;
+      font-size: 0.98rem;
+      margin-bottom: 24px;
     }
 
     .hero-cta {
       display: flex;
       flex-wrap: wrap;
-      gap: 12px;
+      gap: 10px;
     }
 
     .btn-primary {
-      background: var(--primary);
+      background: linear-gradient(135deg, var(--primary), var(--primary-2));
       color: #fff;
       border: none;
-      border-radius: 12px;
+      border-radius: 999px;
       padding: 12px 22px;
       font-family: inherit;
-      font-size: 0.94rem;
+      font-size: 0.9rem;
       font-weight: 700;
       cursor: pointer;
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      transition: transform 0.15s ease, opacity 0.2s ease;
-    }
-
-    [data-theme="dark"] .btn-primary {
-      color: #0b1120;
+      box-shadow: 0 10px 22px -8px rgba(124, 36, 72, 0.45);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
     }
 
     .btn-primary:hover {
-      opacity: 0.92;
-      transform: translateY(-1px);
+      transform: translateY(-2px);
+      box-shadow: 0 14px 26px -8px rgba(124, 36, 72, 0.55);
     }
 
-    .btn-secondary {
-      background: var(--surface-alt);
+    .btn-soft {
+      background: var(--surface-soft);
       color: var(--text);
       border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 12px 20px;
+      border-radius: 999px;
+      padding: 11px 18px;
       font-family: inherit;
-      font-size: 0.94rem;
+      font-size: 0.88rem;
       font-weight: 700;
       cursor: pointer;
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      transition: border-color 0.2s ease;
+      transition: all 0.2s ease;
     }
 
-    .btn-secondary:hover {
+    .btn-soft:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+      transform: translateY(-2px);
+    }
+
+    /* Hero Side Card: Live Snapshot + GPA Ring */
+    .hero-side {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 30px;
+    }
+
+    .gpa-box {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 16px;
+      border-radius: 18px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+    }
+
+    .ring-wrap {
+      position: relative;
+      width: 74px;
+      height: 74px;
+      flex-shrink: 0;
+    }
+
+    .ring-wrap svg {
+      transform: rotate(-90deg);
+      width: 74px;
+      height: 74px;
+    }
+
+    .ring-bg {
+      fill: none;
+      stroke: var(--border);
+      stroke-width: 7;
+    }
+
+    .ring-fill {
+      fill: none;
+      stroke: url(#roseGoldGrad);
+      stroke-width: 7;
+      stroke-linecap: round;
+      stroke-dasharray: 188.5;
+      stroke-dashoffset: 188.5;
+      transition: stroke-dashoffset 1.2s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .ring-val {
+      position: absolute;
+      inset: 0;
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 0.95rem;
+      color: var(--primary);
+    }
+
+    .mini-stats {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+
+    .mini-stat {
+      padding: 13px;
+      border-radius: 16px;
+      background: var(--surface-solid);
+      border: 1px solid var(--border);
+      transition: transform 0.2s ease;
+    }
+
+    .mini-stat:hover {
+      transform: translateY(-2px);
       border-color: var(--primary);
     }
 
-    /* Highlights Strip */
-    .pillars-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 14px;
-      margin-top: 22px;
+    .mini-num {
+      font-family: var(--font-display);
+      font-size: 1.55rem;
+      font-weight: 700;
+      color: var(--primary);
+      line-height: 1.1;
     }
 
-    .pillar-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 18px;
-      box-shadow: var(--shadow-sm);
-    }
-
-    .pillar-icon {
-      font-size: 1.35rem;
-      margin-bottom: 6px;
-    }
-
-    .pillar-title {
+    html[dir="rtl"] .mini-num {
+      font-family: var(--font-ar);
       font-weight: 800;
-      font-size: 0.96rem;
-      margin-bottom: 4px;
     }
 
-    .pillar-text {
-      font-size: 0.85rem;
+    .mini-lbl {
+      font-size: 0.78rem;
       color: var(--text-muted);
+      font-weight: 600;
+      margin-top: 2px;
+    }
+
+    .quick-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 0.86rem;
+      color: var(--text-muted);
+    }
+
+    .quick-meta div {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding-top: 8px;
+      border-top: 1px dashed var(--border);
+    }
+
+    .quick-meta strong {
+      color: var(--text);
+      font-weight: 700;
     }
 
     /* Sections */
@@ -331,237 +467,371 @@
       padding: 28px 0;
     }
 
-    .section-header {
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.65s ease, transform 0.65s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .sec-head {
       display: flex;
-      align-items: baseline;
+      align-items: flex-end;
       justify-content: space-between;
       flex-wrap: wrap;
       gap: 12px;
       margin-bottom: 18px;
     }
 
-    .section-title {
-      font-size: 1.4rem;
+    .sec-eyebrow {
+      font-size: 0.76rem;
       font-weight: 800;
-      letter-spacing: -0.02em;
-      display: flex;
-      align-items: center;
-      gap: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--accent);
+      margin-bottom: 4px;
     }
 
-    .section-title::before {
-      content: "";
-      width: 6px;
-      height: 22px;
-      border-radius: 4px;
-      background: linear-gradient(180deg, var(--primary), var(--accent));
-      display: inline-block;
+    .sec-title {
+      font-family: var(--font-display);
+      font-size: clamp(1.65rem, 3vw, 2.2rem);
+      font-weight: 700;
+      line-height: 1.15;
+    }
+
+    html[dir="rtl"] .sec-title {
+      font-family: var(--font-ar);
+      font-weight: 800;
     }
 
     .card {
       background: var(--surface);
+      backdrop-filter: blur(12px);
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      padding: 24px;
+      padding: 26px;
       box-shadow: var(--shadow-sm);
     }
 
+    /* Interactive Project Story Explorer */
+    .project-shell {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 20px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 26px;
+      padding: 28px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .step-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .step-btn {
+      width: 100%;
+      text-align: start;
+      background: var(--surface-solid);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 14px 16px;
+      font-family: inherit;
+      color: var(--text);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      transition: all 0.2s ease;
+    }
+
+    .step-btn:hover {
+      border-color: var(--primary);
+      transform: translateX(3px);
+    }
+
+    html[dir="rtl"] .step-btn:hover {
+      transform: translateX(-3px);
+    }
+
+    .step-btn.active {
+      background: linear-gradient(135deg, var(--primary), var(--primary-2));
+      color: #fff;
+      border-color: transparent;
+      box-shadow: 0 10px 24px -10px rgba(124, 36, 72, 0.5);
+    }
+
+    .step-num {
+      width: 32px;
+      height: 32px;
+      border-radius: 10px;
+      background: var(--surface-soft);
+      color: var(--primary);
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 0.85rem;
+      flex-shrink: 0;
+    }
+
+    .step-btn.active .step-num {
+      background: rgba(255, 255, 255, 0.22);
+      color: #fff;
+    }
+
+    .step-stage {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .stage-badge {
+      display: inline-flex;
+      align-self: flex-start;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: var(--surface-solid);
+      border: 1px solid var(--border);
+      color: var(--accent);
+      font-size: 0.78rem;
+      font-weight: 800;
+    }
+
+    .stage-title {
+      font-size: 1.32rem;
+      font-weight: 800;
+      margin-top: 8px;
+    }
+
+    .stage-desc {
+      color: var(--text-muted);
+      font-size: 0.98rem;
+      margin-top: 8px;
+    }
+
+    .stage-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .tag-chip {
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--surface-solid);
+      border: 1px solid var(--border);
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    /* Interactive Skills Hub */
+    .filter-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .tab-btn {
+      border: 1px solid var(--border);
+      background: var(--surface-solid);
+      color: var(--text-muted);
+      border-radius: 999px;
+      padding: 7px 15px;
+      font-family: inherit;
+      font-size: 0.84rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .tab-btn.active {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+
+    .skills-hub {
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 18px;
+    }
+
+    .skill-chips-cloud {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-content: flex-start;
+    }
+
+    .skill-chip {
+      border: 1px solid var(--border);
+      background: var(--surface-solid);
+      color: var(--text);
+      border-radius: 14px;
+      padding: 10px 15px;
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: all 0.2s ease;
+    }
+
+    .skill-chip:hover {
+      border-color: var(--primary);
+      transform: translateY(-2px);
+    }
+
+    .skill-chip.selected {
+      background: var(--surface-soft);
+      border-color: var(--primary);
+      color: var(--primary);
+      box-shadow: 0 6px 16px -6px rgba(124, 36, 72, 0.28);
+    }
+
+    .skill-inspector {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    /* Coursework Interactive Cards */
     .two-col {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
       gap: 18px;
     }
 
-    .edu-degree {
-      font-weight: 800;
-      font-size: 1.08rem;
-      color: var(--primary);
-    }
-
-    .edu-school {
-      font-weight: 700;
-      font-size: 0.98rem;
-      margin-top: 4px;
-    }
-
-    .edu-badges {
+    .course-grid {
       display: flex;
       flex-wrap: wrap;
-      gap: 8px;
-      margin: 12px 0 14px;
+      gap: 9px;
+      margin-top: 12px;
     }
 
-    .badge {
-      font-size: 0.82rem;
-      font-weight: 700;
-      padding: 5px 11px;
-      border-radius: 999px;
-      background: var(--surface-alt);
+    .course-btn {
       border: 1px solid var(--border);
+      background: var(--surface-solid);
       color: var(--text);
-    }
-
-    .badge-accent {
-      background: var(--accent-soft);
-      border-color: transparent;
-      color: var(--accent);
-    }
-
-    .info-list {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      font-size: 0.94rem;
-    }
-
-    .info-list li {
-      display: flex;
-      justify-content: space-between;
-      gap: 12px;
-      padding-bottom: 10px;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .info-list li:last-child {
-      border-bottom: none;
-      padding-bottom: 0;
-    }
-
-    .info-key {
-      color: var(--text-muted);
-      font-weight: 600;
-    }
-
-    .info-val {
-      font-weight: 700;
-      text-align: end;
-    }
-
-    /* Project Featured Card */
-    .project-featured {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-inline-start: 4px solid var(--primary);
-      border-radius: var(--radius);
-      padding: 26px;
-      box-shadow: var(--shadow-sm);
-    }
-
-    .project-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-bottom: 12px;
-    }
-
-    .project-name {
-      font-size: 1.18rem;
-      font-weight: 800;
-    }
-
-    .project-type {
+      border-radius: 12px;
+      padding: 8px 13px;
+      font-family: inherit;
       font-size: 0.84rem;
       font-weight: 700;
-      padding: 4px 12px;
-      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .course-btn.active {
       background: var(--primary-soft);
+      border-color: var(--primary);
       color: var(--primary);
     }
 
-    .project-bullets {
-      padding-inline-start: 20px;
-      color: var(--text-muted);
-      font-size: 0.96rem;
-    }
-
-    .project-bullets li + li {
-      margin-top: 8px;
-    }
-
-    /* Skills */
-    .skills-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 18px;
-    }
-
-    .skill-card-title {
-      font-size: 1.04rem;
-      font-weight: 800;
-      margin-bottom: 6px;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .skill-note {
+    .course-note {
+      margin-top: 14px;
+      padding: 14px;
+      border-radius: 14px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
       font-size: 0.88rem;
       color: var(--text-muted);
-      margin-bottom: 12px;
     }
 
-    .skills-wrap {
+    .lang-bar-wrap {
+      margin-top: 12px;
       display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-top: 10px;
-    }
-
-    .skill-pill {
-      padding: 7px 13px;
-      border-radius: 10px;
-      background: var(--surface-alt);
-      border: 1px solid var(--border);
-      font-size: 0.86rem;
-      font-weight: 600;
-    }
-
-    /* Contact */
-    .contact-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      flex-direction: column;
       gap: 14px;
     }
 
-    .contact-item {
+    .lang-bar-head {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.9rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .bar-track {
+      height: 9px;
+      border-radius: 999px;
+      background: var(--surface-soft);
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+
+    .bar-fill {
+      height: 100%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--primary), var(--accent));
+      width: 0%;
+      transition: width 1s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    /* Contact & Shareable Actions */
+    .contact-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 14px;
+    }
+
+    .contact-card {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: var(--radius);
+      border-radius: 18px;
       padding: 18px;
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 12px;
       box-shadow: var(--shadow-sm);
+      transition: transform 0.2s ease, border-color 0.2s ease;
     }
 
-    .contact-label {
-      font-size: 0.78rem;
+    .contact-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--primary);
+    }
+
+    .contact-lbl {
+      font-size: 0.76rem;
       color: var(--text-muted);
       font-weight: 700;
     }
 
     .contact-val {
+      font-size: 0.92rem;
       font-weight: 700;
-      font-size: 0.93rem;
       word-break: break-word;
     }
 
-    .contact-val:hover {
-      color: var(--primary);
-    }
-
-    /* Footer */
     footer {
-      margin-top: 28px;
-      padding: 26px 0 38px;
+      margin-top: 26px;
+      padding: 28px 0 42px;
       border-top: 1px solid var(--border);
       text-align: center;
       color: var(--text-muted);
-      font-size: 0.88rem;
+      font-size: 0.86rem;
     }
 
     .toast {
@@ -570,15 +840,15 @@
       inset-inline-end: 24px;
       background: var(--text);
       color: var(--bg);
-      padding: 10px 18px;
-      border-radius: 12px;
-      font-size: 0.88rem;
+      padding: 11px 18px;
+      border-radius: 999px;
+      font-size: 0.85rem;
       font-weight: 700;
       opacity: 0;
       pointer-events: none;
       transform: translateY(10px);
       transition: all 0.25s ease;
-      z-index: 100;
+      z-index: 130;
     }
 
     .toast.show {
@@ -586,54 +856,41 @@
       transform: translateY(0);
     }
 
-    @media (max-width: 900px) {
-      .pillars-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-    }
-
-    @media (max-width: 720px) {
-      .nav-links {
-        display: none;
-        position: absolute;
-        top: 68px;
-        left: 0;
-        right: 0;
-        background: var(--surface);
-        border-bottom: 1px solid var(--border);
-        flex-direction: column;
-        padding: 16px 20px;
-        align-items: flex-start;
-        gap: 14px;
-      }
-      .nav-links.open {
-        display: flex;
-      }
-      .menu-toggle {
-        display: inline-flex;
-      }
-      .hero {
-        padding: 24px 0 18px;
-      }
-      .hero-card {
-        padding: 24px 18px;
-      }
-      .pillars-grid,
-      .two-col,
-      .skills-grid {
+    @media (max-width: 860px) {
+      .hero-grid,
+      .project-shell,
+      .skills-hub,
+      .two-col {
         grid-template-columns: 1fr;
       }
     }
 
+    @media (max-width: 700px) {
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        right: 0;
+        background: var(--surface-solid);
+        border-bottom: 1px solid var(--border);
+        flex-direction: column;
+        padding: 14px 20px;
+        align-items: stretch;
+      }
+      .nav-links.open { display: flex; }
+      .menu-toggle { display: inline-flex; }
+      .hero-main, .hero-side, .project-shell, .card {
+        padding: 22px 18px;
+      }
+    }
+
     @media print {
-      .navbar, .hero-cta, .toast, .copy-btn {
+      .navbar, .hero-cta, .filter-tabs, .toast, .copy-btn, .scroll-progress {
         display: none !important;
       }
-      body {
-        background: #fff;
-        color: #000;
-      }
-      .hero-card, .card, .project-featured, .pillar-card, .contact-item {
+      body { background: #fff !important; color: #000 !important; }
+      .hero-main, .hero-side, .card, .project-shell, .contact-card {
         box-shadow: none !important;
         break-inside: avoid;
       }
@@ -641,24 +898,26 @@
   </style>
 </head>
 <body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
   <header class="navbar">
     <div class="container nav-inner">
       <a href="#top" class="brand">
-        <span class="brand-badge">MT</span>
-        <span id="navName">Mariam Tamer Ahmed</span>
+        <span class="monogram">MT</span>
+        <span id="navBrand">Mariam Tamer</span>
       </a>
 
       <nav class="nav-links" id="navLinks">
-        <a href="#education" data-i18n="navEdu">Education</a>
-        <a href="#projects" data-i18n="navProjects">Projects</a>
+        <a href="#project" data-i18n="navProject">Project</a>
         <a href="#skills" data-i18n="navSkills">Skills</a>
+        <a href="#education" data-i18n="navEdu">Education</a>
         <a href="#contact" data-i18n="navContact">Contact</a>
       </nav>
 
       <div class="nav-actions">
-        <button class="icon-btn" id="langToggle" type="button" aria-label="Toggle Language">عربي</button>
-        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle Theme">🌙</button>
-        <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="Toggle Menu">☰</button>
+        <button class="pill-btn" id="langBtn" type="button">عربي</button>
+        <button class="pill-btn" id="themeBtn" type="button" aria-label="Toggle theme">🌙</button>
+        <button class="pill-btn menu-toggle" id="menuBtn" type="button" aria-label="Menu">☰</button>
       </div>
     </div>
   </header>
@@ -666,55 +925,130 @@
   <main id="top" class="container">
     <!-- Hero -->
     <section class="hero">
-      <div class="hero-card">
-        <div class="hero-tag" id="heroBadge"></div>
-        <h1 class="hero-title" id="heroName"></h1>
-        <p class="hero-subtitle" id="heroTitle"></p>
-        <div class="hero-meta" id="heroMeta"></div>
-        <p class="hero-desc" id="heroSummary"></p>
-        <div class="hero-cta">
-          <a href="#contact" class="btn-primary" data-i18n="ctaContact">Contact Me</a>
-          <a id="emailBtn" href="mailto:mariam.ahmed.25050059@iu.edu.eg" class="btn-secondary" data-i18n="ctaEmail">Send Email</a>
-          <button class="btn-secondary" id="printBtn" type="button" data-i18n="ctaPrint">Print / Save PDF</button>
+      <div class="hero-grid">
+        <div class="hero-main">
+          <div class="status-pill">
+            <span class="pulse-dot"></span>
+            <span id="statusText"></span>
+          </div>
+          <h1 class="hero-name" id="heroName">Mariam Tamer Ahmed</h1>
+          <div class="hero-rotator">
+            <span>✦</span>
+            <span class="rotator-word" id="rotatorWord"></span>
+          </div>
+          <p class="hero-summary" id="heroSummary"></p>
+          <div class="hero-cta">
+            <a id="waBtn" href="https://wa.me/201000941068" target="_blank" rel="noopener noreferrer" class="btn-primary" data-i18n="ctaWhatsapp">WhatsApp Me</a>
+            <button id="vcardBtn" type="button" class="btn-soft" data-i18n="ctaVcard">Save Contact</button>
+            <button id="shareBtn" type="button" class="btn-soft" data-i18n="ctaShare">Share Link</button>
+            <button id="printBtn" type="button" class="btn-soft" data-i18n="ctaPrint">Save PDF</button>
+          </div>
+        </div>
+
+        <aside class="hero-side">
+          <div class="gpa-box">
+            <div class="ring-wrap">
+              <svg viewBox="0 0 70 70">
+                <defs>
+                  <linearGradient id="roseGoldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#7c2448" />
+                    <stop offset="100%" stop-color="#c48a5a" />
+                  </linearGradient>
+                </defs>
+                <circle class="ring-bg" cx="35" cy="35" r="30" />
+                <circle class="ring-fill" id="gpaRing" cx="35" cy="35" r="30" />
+              </svg>
+              <div class="ring-val">2.90</div>
+            </div>
+            <div>
+              <div style="font-size: 0.78rem; color: var(--accent); font-weight: 800;" id="gpaLabel"></div>
+              <div style="font-weight: 800; font-size: 0.98rem;" id="uniShort"></div>
+              <div style="font-size: 0.82rem; color: var(--text-muted);" id="yearShort"></div>
+            </div>
+          </div>
+
+          <div class="mini-stats" id="miniStats"></div>
+
+          <div class="quick-meta" id="quickMeta"></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Interactive Featured Project Walkthrough -->
+    <section id="project" class="reveal">
+      <div class="sec-head">
+        <div>
+          <div class="sec-eyebrow" data-i18n="eyebrowProject">Hands-On Experience</div>
+          <h2 class="sec-title" data-i18n="titleProject">E-Commerce Clothing Website</h2>
+        </div>
+        <span class="pill-btn" style="cursor: default;" data-i18n="personalTag">Personal Project</span>
+      </div>
+
+      <div class="project-shell">
+        <div class="step-list" id="projectSteps"></div>
+        <div class="step-stage" id="projectStage"></div>
+      </div>
+    </section>
+
+    <!-- Interactive Skills Explorer -->
+    <section id="skills" class="reveal">
+      <div class="sec-head">
+        <div>
+          <div class="sec-eyebrow" data-i18n="eyebrowSkills">Interactive Toolkit</div>
+          <h2 class="sec-title" data-i18n="titleSkills">Skills & AI Fluency</h2>
+        </div>
+        <div class="filter-tabs" id="skillTabs"></div>
+      </div>
+
+      <div class="skills-hub">
+        <div class="card">
+          <p style="font-size: 0.86rem; color: var(--text-muted); margin-bottom: 14px;" data-i18n="skillsHint">
+            Tap any skill below to see how it supports marketing, e-commerce, and productivity:
+          </p>
+          <div class="skill-chips-cloud" id="skillChips"></div>
+        </div>
+        <div class="skill-inspector" id="skillInspector"></div>
+      </div>
+    </section>
+
+    <!-- Education & Languages -->
+    <section id="education" class="reveal">
+      <div class="sec-head">
+        <div>
+          <div class="sec-eyebrow" data-i18n="eyebrowEdu">Academic Background</div>
+          <h2 class="sec-title" data-i18n="titleEdu">Education & Languages</h2>
         </div>
       </div>
 
-      <div class="pillars-grid" id="pillarsGrid"></div>
-    </section>
-
-    <!-- Education & Personal Details -->
-    <section id="education">
-      <div class="section-header">
-        <h2 class="section-title" data-i18n="secEdu">Education & Profile</h2>
-      </div>
       <div class="two-col">
-        <div class="card" id="educationCard"></div>
-        <div class="card" id="personalCard"></div>
-      </div>
-    </section>
+        <div class="card">
+          <div style="font-weight: 800; font-size: 1.08rem; color: var(--primary);" id="eduDegree"></div>
+          <div style="font-weight: 700; font-size: 0.96rem; margin-top: 4px;" id="eduSchool"></div>
+          <div style="font-size: 0.85rem; color: var(--accent); font-weight: 700; margin-top: 4px;" id="eduPeriod"></div>
+          <div style="margin-top: 14px; font-size: 0.84rem; font-weight: 700; color: var(--text-muted);" data-i18n="courseHint">
+            Relevant Coursework (tap a course):
+          </div>
+          <div class="course-grid" id="courseGrid"></div>
+          <div class="course-note" id="courseNote"></div>
+        </div>
 
-    <!-- Projects -->
-    <section id="projects">
-      <div class="section-header">
-        <h2 class="section-title" data-i18n="secProjects">Projects</h2>
+        <div class="card">
+          <h3 style="font-size: 1.08rem; font-weight: 800; margin-bottom: 6px;" data-i18n="langTitle">Languages & Profile</h3>
+          <div class="lang-bar-wrap" id="langBars"></div>
+          <div class="quick-meta" style="margin-top: 18px;" id="profileFacts"></div>
+        </div>
       </div>
-      <div id="projectsWrap"></div>
-    </section>
-
-    <!-- Skills -->
-    <section id="skills">
-      <div class="section-header">
-        <h2 class="section-title" data-i18n="secSkills">Skills & Tools</h2>
-      </div>
-      <div class="skills-grid" id="skillsGrid"></div>
     </section>
 
     <!-- Contact -->
-    <section id="contact">
-      <div class="section-header">
-        <h2 class="section-title" data-i18n="secContact">Contact & References</h2>
+    <section id="contact" class="reveal">
+      <div class="sec-head">
+        <div>
+          <div class="sec-eyebrow" data-i18n="eyebrowContact">Let's Connect</div>
+          <h2 class="sec-title" data-i18n="titleContact">Contact & References</h2>
+        </div>
       </div>
-      <div class="contact-grid" id="contactGrid"></div>
+      <div class="contact-cards" id="contactCards"></div>
     </section>
   </main>
 
@@ -724,366 +1058,598 @@
     </div>
   </footer>
 
-  <div class="toast" id="toast">Copied!</div>
+  <div class="toast" id="toast"></div>
 
   <script>
-    const PROFILE_DATA = {
+    const DATA = {
       en: {
+        brand: "Mariam Tamer",
         name: "Mariam Tamer Ahmed",
-        badge: "Open to Internships & Entry-Level Roles • Marketing, Sales & E-Commerce",
-        title: "Business Administration Student — Innovation University",
-        location: "Belbeis, Sharqia, Egypt",
-        phone: "+20 100 094 1068",
-        email: "mariam.ahmed.25050059@iu.edu.eg",
-        summary:
-          "Motivated second-year Business Administration student at Innovation University with hands-on experience building an e-commerce website for clothing sales. Skilled in using AI tools to boost productivity, create content, and analyze information. Eager to apply business knowledge and digital skills in an internship or entry-level role in marketing, sales, or e-commerce.",
-        pillars: [
-          { icon: "🎓", title: "BBA Student", text: "Innovation University • GPA 2.90 / 4.0 (2025–2029)" },
-          { icon: "🛍️", title: "E-Commerce", text: "Built & launched an online clothing store" },
-          { icon: "🤖", title: "AI Productivity", text: "ChatGPT, Claude, Gemini, Copilot & Canva AI" },
-          { icon: "🎯", title: "Target Roles", text: "Marketing, Sales & E-Commerce" }
+        status: "Open to Internships & Entry-Level Roles in Marketing, Sales & E-Commerce",
+        roles: [
+          "Business Administration Student",
+          "E-Commerce Website Builder",
+          "AI-Powered Content & Research",
+          "Aspiring Marketing & Sales Talent"
         ],
-        education: {
-          heading: "Education",
-          degree: "Bachelor of Business Administration",
-          institution: "Innovation University, 10th of Ramadan City",
-          period: "2025 – Expected 2029 (currently in second year)",
-          gpa: "GPA: 2.90 / 4.0",
-          courseworkLabel: "Relevant Coursework",
-          coursework: [
-            "Principles of Management",
-            "Principles of Marketing",
-            "Microeconomics",
-            "Financial Accounting",
-            "Business Statistics"
-          ]
-        },
-        personal: {
-          heading: "Languages & Personal Information",
-          rows: [
-            { key: "Arabic", val: "Native" },
-            { key: "English", val: "Very Good" },
-            { key: "Age", val: "19" },
-            { key: "Nationality", val: "Egyptian" },
-            { key: "Location", val: "Belbeis, Sharqia, Egypt" },
-            { key: "References", val: "Available upon request" }
-          ]
-        },
-        project: {
-          title: "E-Commerce Clothing Website",
-          type: "Personal Project",
-          bullets: [
-            "Designed and launched an online store for selling clothing, from product listing to checkout.",
-            "Organized product categories, wrote product descriptions, and set pricing.",
-            "Used AI tools to generate marketing content and product images, cutting content-creation time.",
-            "Promoted the store on social media to attract customers and drive traffic."
-          ]
-        },
-        skillGroups: [
+        summary:
+          "Motivated second-year Business Administration student at Innovation University with hands-on experience building an e-commerce website for clothing sales. Skilled in using AI tools to boost productivity, create content, and analyze information.",
+        gpaLabel: "Cumulative GPA (out of 4.0)",
+        uniShort: "Innovation University",
+        yearShort: "BBA • 2025 – Expected 2029 (2nd Year)",
+        miniStats: [
+          { num: "5+", lbl: "AI Tools Mastered" },
+          { num: "5", lbl: "Core BBA Courses" },
+          { num: "1", lbl: "Live Store Built" },
+          { num: "2", lbl: "Languages" }
+        ],
+        quickMeta: [
+          { k: "Location", v: "Belbeis, Sharqia, Egypt" },
+          { k: "Age & Nationality", v: "19 • Egyptian" },
+          { k: "References", v: "Available upon request" }
+        ],
+        projectSteps: [
           {
-            icon: "🤖",
-            title: "AI Tools",
-            note: "Prompt writing, content creation, research and data summarization",
-            items: ["ChatGPT", "Claude", "Google Gemini", "Microsoft Copilot", "Canva AI"]
+            step: "01",
+            title: "Storefront & Checkout Flow",
+            tag: "Website Building",
+            desc: "Designed and launched an online store for selling clothing, from product listing to checkout — creating a complete shopping journey for customers.",
+            chips: ["End-to-End Store Setup", "Product Listing", "Checkout Flow"]
           },
           {
-            icon: "🛒",
-            title: "Digital & E-Commerce",
-            note: "Building digital storefronts and driving online customer engagement",
-            items: ["Website Building", "Online Store Management", "Social Media Marketing", "Basic Digital Marketing"]
+            step: "02",
+            title: "Merchandising & Pricing",
+            tag: "E-Commerce Management",
+            desc: "Organized product categories, wrote engaging product descriptions, and set pricing to keep the catalog structured and easy to browse.",
+            chips: ["Category Architecture", "Product Copywriting", "Pricing Strategy"]
           },
           {
-            icon: "💻",
-            title: "Computer Skills",
-            note: "Productivity suites for reporting, presentations, and collaboration",
-            items: ["Microsoft Word", "Microsoft Excel", "Microsoft PowerPoint", "Google Workspace"]
+            step: "03",
+            title: "AI Content & Product Visuals",
+            tag: "AI Productivity",
+            desc: "Used AI tools to generate marketing content and product images, cutting content-creation time while keeping promotional messaging sharp.",
+            chips: ["Prompt Writing", "AI Product Imagery", "Faster Turnaround"]
           },
           {
-            icon: "🤝",
-            title: "Soft Skills",
-            note: "Core strengths for collaborative business environments",
-            items: ["Communication", "Teamwork", "Time Management", "Problem Solving", "Fast Learner"]
+            step: "04",
+            title: "Social Media Promotion",
+            tag: "Marketing & Traffic",
+            desc: "Promoted the clothing store on social media to attract customers and drive traffic directly to the online storefront.",
+            chips: ["Social Media Marketing", "Customer Acquisition", "Traffic Growth"]
           }
         ],
-        contact: [
-          { label: "Email", value: "mariam.ahmed.25050059@iu.edu.eg", href: "mailto:mariam.ahmed.25050059@iu.edu.eg", copyable: true },
-          { label: "Phone / WhatsApp", value: "+20 100 094 1068", href: "tel:+201000941068", copyable: true },
-          { label: "Location", value: "Belbeis, Sharqia, Egypt", copyable: false }
+        skillCategories: [
+          { id: "ALL", label: "All Skills" },
+          { id: "AI", label: "AI Tools" },
+          { id: "ECOM", label: "Digital & E-Commerce" },
+          { id: "TECH", label: "Computer" },
+          { id: "SOFT", label: "Soft Skills" }
+        ],
+        skills: [
+          { name: "ChatGPT", cat: "AI", icon: "✨", detail: "Prompt writing, marketing copy, ideation, and rapid research summarization." },
+          { name: "Claude", cat: "AI", icon: "🧠", detail: "Structured writing, content drafting, and clear information analysis." },
+          { name: "Google Gemini", cat: "AI", icon: "💎", detail: "Research, brainstorming campaigns, and summarizing business data." },
+          { name: "Microsoft Copilot", cat: "AI", icon: "⚡", detail: "Boosting everyday office productivity across documents and presentations." },
+          { name: "Canva AI", cat: "AI", icon: "🎨", detail: "Creating visual marketing assets and product imagery for clothing campaigns." },
+          { name: "Website Building", cat: "ECOM", icon: "🛍️", detail: "Built and launched an online clothing storefront from product listing to checkout." },
+          { name: "Online Store Management", cat: "ECOM", icon: "📦", detail: "Category organization, product descriptions, and structured pricing setup." },
+          { name: "Social Media Marketing", cat: "ECOM", icon: "📱", detail: "Promoting online store collections on social platforms to attract buyers." },
+          { name: "Basic Digital Marketing", cat: "ECOM", icon: "📣", detail: "Connecting customer messaging, visuals, and traffic generation." },
+          { name: "Microsoft Word", cat: "TECH", icon: "📝", detail: "Professional business reports, proposals, and structured documentation." },
+          { name: "Microsoft Excel", cat: "TECH", icon: "📊", detail: "Organizing product pricing, business statistics, and tabular tracking." },
+          { name: "Microsoft PowerPoint", cat: "TECH", icon: "📽️", detail: "Building clean presentations for university and marketing concepts." },
+          { name: "Google Workspace", cat: "TECH", icon: "☁️", detail: "Cloud collaboration across Docs, Sheets, and Slides." },
+          { name: "Communication", cat: "SOFT", icon: "💬", detail: "Clear written and verbal communication with teams and customers." },
+          { name: "Teamwork", cat: "SOFT", icon: "🤝", detail: "Collaborative execution across shared academic and digital tasks." },
+          { name: "Time Management", cat: "SOFT", icon: "⏱️", detail: "Balancing second-year university studies with hands-on project delivery." },
+          { name: "Problem Solving", cat: "SOFT", icon: "🧩", detail: "Practical troubleshooting across store workflows and content bottlenecks." },
+          { name: "Fast Learner", cat: "SOFT", icon: "🚀", detail: "Quickly adopts modern AI and digital tools to deliver faster results." }
+        ],
+        edu: {
+          degree: "Bachelor of Business Administration",
+          school: "Innovation University, 10th of Ramadan City",
+          period: "2025 – Expected 2029 (currently in second year) • GPA: 2.90 / 4.0",
+          courses: [
+            { name: "Principles of Management", note: "Core foundations of planning, organizing, leading teams, and coordinating operations." },
+            { name: "Principles of Marketing", note: "Customer positioning, value propositions, promotion channels, and brand messaging." },
+            { name: "Microeconomics", note: "Pricing dynamics, consumer behavior, and supply-and-demand decision making." },
+            { name: "Financial Accounting", note: "Reading financial statements, tracking revenue/costs, and business accountability." },
+            { name: "Business Statistics", note: "Summarizing data, spotting trends, and supporting evidence-based business choices." }
+          ]
+        },
+        languages: [
+          { name: "Arabic", level: "Native", pct: 100 },
+          { name: "English", level: "Very Good", pct: 84 }
+        ],
+        profileFacts: [
+          { k: "Age", v: "19" },
+          { k: "Nationality", v: "Egyptian" },
+          { k: "Location", v: "Belbeis, Sharqia, Egypt" },
+          { k: "References", v: "Available upon request" }
+        ],
+        contacts: [
+          { label: "Email", value: "mariam.ahmed.25050059@iu.edu.eg", href: "mailto:mariam.ahmed.25050059@iu.edu.eg", copy: true },
+          { label: "Phone / WhatsApp", value: "+20 100 094 1068", href: "tel:+201000941068", copy: true },
+          { label: "Location", value: "Belbeis, Sharqia, Egypt", copy: false },
+          { label: "References", value: "Available upon request", copy: false }
         ]
       },
       ar: {
+        brand: "مريم تامر",
         name: "مريم تامر أحمد",
-        badge: "متاحة للتدريب أو فرص العمل المبتدئة • التسويق، المبيعات والتجارة الإلكترونية",
-        title: "طالبة إدارة أعمال — جامعة الابتكار (Innovation University)",
-        location: "بلبيس، الشرقية، مصر",
-        phone: "+20 100 094 1068",
-        email: "mariam.ahmed.25050059@iu.edu.eg",
-        summary:
-          "طالبة إدارة أعمال في السنة الثانية بجامعة الابتكار (Innovation University) ولديها خبرة عملية في بناء موقع تجارة إلكترونية لبيع الملابس. متمكنة من استخدام أدوات الذكاء الاصطناعي لزيادة الإنتاجية، إنشاء المحتوى، وتحليل المعلومات. تتطلع لتطبيق معرفتها التجارية ومهاراتها الرقمية في تدريب أو وظيفة مبتدئة في التسويق أو المبيعات أو التجارة الإلكترونية.",
-        pillars: [
-          { icon: "🎓", title: "بكالوريوس إدارة الأعمال", text: "جامعة الابتكار • المعدل التراكمي 2.90 / 4.0" },
-          { icon: "🛍️", title: "التجارة الإلكترونية", text: "تصميم وإطلاق متجر إلكتروني للملابس" },
-          { icon: "🤖", title: "أدوات الذكاء الاصطناعي", text: "ChatGPT, Claude, Gemini, Copilot & Canva AI" },
-          { icon: "🎯", title: "المجالات المستهدفة", text: "التسويق، المبيعات والتجارة الإلكترونية" }
+        status: "متاحة للتدريب والفرص المبتدئة في التسويق والمبيعات والتجارة الإلكترونية",
+        roles: [
+          "طالبة إدارة أعمال — جامعة الابتكار",
+          "مصممة متاجر تجارة إلكترونية",
+          "صناعة المحتوى والبحث بالذكاء الاصطناعي",
+          "شغوفة بالتسويق والمبيعات الرقمية"
         ],
-        education: {
-          heading: "التعليم",
-          degree: "بكالوريوس إدارة الأعمال (BBA)",
-          institution: "جامعة الابتكار (Innovation University) — مدينة العاشر من رمضان",
-          period: "2025 – متوقع التخرج 2029 (حالياً في السنة الثانية)",
-          gpa: "المعدل التراكمي: 2.90 / 4.0",
-          courseworkLabel: "المقررات الدراسية ذات الصلة",
-          coursework: [
-            "مبادئ الإدارة",
-            "مبادئ التسويق",
-            "الاقتصاد الجزئي",
-            "المحاسبة المالية",
-            "إحصاء الأعمال"
-          ]
-        },
-        personal: {
-          heading: "اللغات والمعلومات الشخصية",
-          rows: [
-            { key: "العربية", val: "اللغة الأم" },
-            { key: "الإنجليزية", val: "جيد جداً" },
-            { key: "العمر", val: "19 سنة" },
-            { key: "الجنسية", val: "مصرية" },
-            { key: "الموقع", val: "بلبيس، الشرقية، مصر" },
-            { key: "المراجع", val: "متاحة عند الطلب" }
-          ]
-        },
-        project: {
-          title: "موقع تجارة إلكترونية لبيع الملابس",
-          type: "مشروع شخصي",
-          bullets: [
-            "تصميم وإطلاق متجر إلكتروني لبيع الملابس بدءاً من عرض المنتجات وحتى إتمام الطلب (Checkout).",
-            "تنظيم أقسام المنتجات، كتابة أوصاف المنتجات، وتحديد الأسعار.",
-            "استخدام أدوات الذكاء الاصطناعي لإنشاء المحتوى التسويقي وصور المنتجات مما قلّل وقت إنشاء المحتوى.",
-            "الترويج للمتجر عبر منصات التواصل الاجتماعي لجذب العملاء وزيادة الزيارات."
-          ]
-        },
-        skillGroups: [
+        summary:
+          "طالبة إدارة أعمال في السنة الثانية بجامعة الابتكار (Innovation University) ولديها خبرة عملية في بناء موقع تجارة إلكترونية لبيع الملابس. متمكنة من استخدام أدوات الذكاء الاصطناعي لزيادة الإنتاجية وإنشاء المحتوى وتحليل المعلومات.",
+        gpaLabel: "المعدل التراكمي (من 4.0)",
+        uniShort: "جامعة الابتكار",
+        yearShort: "بكالوريوس إدارة الأعمال • 2025 – 2029",
+        miniStats: [
+          { num: "+5", lbl: "أدوات ذكاء اصطناعي" },
+          { num: "5", lbl: "مقررات أساسية" },
+          { num: "1", lbl: "متجر إلكتروني منجز" },
+          { num: "2", lbl: "اللغات" }
+        ],
+        quickMeta: [
+          { k: "الموقع", v: "بلبيس، الشرقية، مصر" },
+          { k: "العمر والجنسية", v: "19 سنة • مصرية" },
+          { k: "المراجع", v: "متاحة عند الطلب" }
+        ],
+        projectSteps: [
           {
-            icon: "🤖",
-            title: "أدوات الذكاء الاصطناعي",
-            note: "كتابة الأوامر (Prompting)، إنشاء المحتوى، البحث وتلخيص البيانات",
-            items: ["ChatGPT", "Claude", "Google Gemini", "Microsoft Copilot", "Canva AI"]
+            step: "01",
+            title: "تصميم المتجر وإتمام الطلب",
+            tag: "بناء المواقع",
+            desc: "تصميم وإطلاق متجر إلكتروني لبيع الملابس بدءاً من عرض المنتجات وحتى صفحة إتمام الطلب (Checkout).",
+            chips: ["إطلاق متجر متكامل", "عرض المنتجات", "تجربة شراء سلسة"]
           },
           {
-            icon: "🛒",
-            title: "المهارات الرقمية والتجارة الإلكترونية",
-            note: "بناء المتاجر الإلكترونية والتسويق عبر الإنترنت",
-            items: ["بناء المواقع", "إدارة المتاجر الإلكترونية", "التسويق عبر السوشيال ميديا", "أساسيات التسويق الرقمي"]
+            step: "02",
+            title: "تنسيق الأقسام والتسعير",
+            tag: "إدارة المتجر",
+            desc: "تنظيم أقسام الملابس وكتابة أوصاف واضحة وجذابة للمنتجات وتحديد التسعير المناسب.",
+            chips: ["تنظيم الأقسام", "كتابة وصف المنتجات", "التسعير"]
           },
           {
-            icon: "💻",
-            title: "مهارات الحاسب",
-            note: "برامج الأوفيس والأدوات السحابية للعمل والتقارير",
-            items: ["Microsoft Word", "Microsoft Excel", "Microsoft PowerPoint", "Google Workspace"]
+            step: "03",
+            title: "المحتوى وصور المنتجات بالذكاء الاصطناعي",
+            tag: "إنتاجية الذكاء الاصطناعي",
+            desc: "استخدام أدوات الذكاء الاصطناعي لإنتاج المحتوى التسويقي وصور المنتجات مما قلّل وقت الإعداد بشكل ملحوظ.",
+            chips: ["كتابة الأوامر", "صور منتجات بالـ AI", "سرعة التنفيذ"]
           },
           {
-            icon: "🤝",
-            title: "المهارات الشخصية",
-            note: "نقاط قوة تدعم العمل الجماعي وبيئات الأعمال",
-            items: ["التواصل الفعّال", "العمل الجماعي", "إدارة الوقت", "حل المشكلات", "سرعة التعلم"]
+            step: "04",
+            title: "التسويق عبر السوشيال ميديا",
+            tag: "التسويق وجذب العملاء",
+            desc: "الترويج للمتجر عبر منصات التواصل الاجتماعي لجذب العملاء وزيادة الزيارات للمتجر.",
+            chips: ["التسويق عبر السوشيال ميديا", "جذب العملاء", "زيادة الزيارات"]
           }
         ],
-        contact: [
-          { label: "البريد الإلكتروني", value: "mariam.ahmed.25050059@iu.edu.eg", href: "mailto:mariam.ahmed.25050059@iu.edu.eg", copyable: true },
-          { label: "الموبايل / واتساب", value: "+20 100 094 1068", href: "tel:+201000941068", copyable: true },
-          { label: "الموقع", value: "بلبيس، الشرقية، مصر", copyable: false }
+        skillCategories: [
+          { id: "ALL", label: "كل المهارات" },
+          { id: "AI", label: "أدوات الذكاء الاصطناعي" },
+          { id: "ECOM", label: "التجارة الإلكترونية والتسويق" },
+          { id: "TECH", label: "مهارات الحاسب" },
+          { id: "SOFT", label: "المهارات الشخصية" }
+        ],
+        skills: [
+          { name: "ChatGPT", cat: "AI", icon: "✨", detail: "كتابة الأوامر الاحترافية، صياغة المحتوى التسويقي، وتلخيص الأبحاث." },
+          { name: "Claude", cat: "AI", icon: "🧠", detail: "صياغة النصوص المنظمة وتحليل المعلومات بوضوح." },
+          { name: "Google Gemini", cat: "AI", icon: "💎", detail: "البحث وتوليد أفكار الحملات وتلخيص البيانات." },
+          { name: "Microsoft Copilot", cat: "AI", icon: "⚡", detail: "تسريع إنجاز المستندات والعروض التقديمية اليومية." },
+          { name: "Canva AI", cat: "AI", icon: "🎨", detail: "تصميم المواد البصرية وصور المنتجات لحملات الملابس." },
+          { name: "بناء المواقع", cat: "ECOM", icon: "🛍️", detail: "تصميم وإطلاق متجر ملابس إلكتروني من العرض حتى الدفع." },
+          { name: "إدارة المتاجر الإلكترونية", cat: "ECOM", icon: "📦", detail: "تنظيم التصنيفات، كتابة أوصاف المنتجات، وإدارة التسعير." },
+          { name: "التسويق عبر السوشيال ميديا", cat: "ECOM", icon: "📱", detail: "الترويج للمنتجات عبر المنصات الاجتماعية لجذب المشتريات." },
+          { name: "أساسيات التسويق الرقمي", cat: "ECOM", icon: "📣", detail: "ربط الرسائل التسويقية بالجمهور المستهدف وزيادة التفاعل." },
+          { name: "Microsoft Word", cat: "TECH", icon: "📝", detail: "إعداد التقارير والمستندات الإدارية باحترافية." },
+          { name: "Microsoft Excel", cat: "TECH", icon: "📊", detail: "تنظيم قوائم الأسعار، الإحصاءات، وجداول المتابعة." },
+          { name: "Microsoft PowerPoint", cat: "TECH", icon: "📽️", detail: "تصميم عروض تقديمية مرتبة للدراسة ومشاريع التسويق." },
+          { name: "Google Workspace", cat: "TECH", icon: "☁️", detail: "العمل التعاوني السحابي عبر Docs وSheets وSlides." },
+          { name: "التواصل الفعّال", cat: "SOFT", icon: "💬", detail: "تواصل واضح ولبق مع فريق العمل والعملاء." },
+          { name: "العمل الجماعي", cat: "SOFT", icon: "🤝", detail: "التعاون الفعّال لإنجاز المهام المشتركة." },
+          { name: "إدارة الوقت", cat: "SOFT", icon: "⏱️", detail: "الموازنة بين الدراسة الجامعية وتنفيذ المشاريع العملية." },
+          { name: "حل المشكلات", cat: "SOFT", icon: "🧩", detail: "معالجة تحديات سير العمل والمحتوى بأسلوب عملي." },
+          { name: "سرعة التعلم", cat: "SOFT", icon: "🚀", detail: "استيعاب سريع للأدوات الرقمية وأدوات الذكاء الاصطناعي الحديثة." }
+        ],
+        edu: {
+          degree: "بكالوريوس إدارة الأعمال (BBA)",
+          school: "جامعة الابتكار (Innovation University) — مدينة العاشر من رمضان",
+          period: "2025 – متوقع التخرج 2029 (حالياً في السنة الثانية) • المعدل: 2.90 / 4.0",
+          courses: [
+            { name: "مبادئ الإدارة", note: "أساسيات التخطيط والتنظيم والقيادة وتنسيق العمليات الإدارية." },
+            { name: "مبادئ التسويق", note: "فهم احتياجات العملاء، بناء القيمة، وقنوات الترويج." },
+            { name: "الاقتصاد الجزئي", note: "ديناميكيات التسعير وسلوك المستهلك وقرارات العرض والطلب." },
+            { name: "المحاسبة المالية", note: "قراءة القوائم المالية ومتابعة الإيرادات والتكاليف." },
+            { name: "إحصاء الأعمال", note: "تحليل الأرقام والاتجاهات لدعم قرارات العمل بالبيانات." }
+          ]
+        },
+        languages: [
+          { name: "العربية", level: "اللغة الأم", pct: 100 },
+          { name: "الإنجليزية", level: "جيد جداً", pct: 84 }
+        ],
+        profileFacts: [
+          { k: "العمر", v: "19 سنة" },
+          { k: "الجنسية", v: "مصرية" },
+          { k: "الموقع", v: "بلبيس، الشرقية، مصر" },
+          { k: "المراجع", v: "متاحة عند الطلب" }
+        ],
+        contacts: [
+          { label: "البريد الإلكتروني", value: "mariam.ahmed.25050059@iu.edu.eg", href: "mailto:mariam.ahmed.25050059@iu.edu.eg", copy: true },
+          { label: "الموبايل / واتساب", value: "+20 100 094 1068", href: "tel:+201000941068", copy: true },
+          { label: "الموقع", value: "بلبيس، الشرقية، مصر", copy: false },
+          { label: "المراجع", value: "متاحة عند الطلب", copy: false }
         ]
       }
     };
 
-    const UI_STRINGS = {
+    const UI = {
       en: {
-        navEdu: "Education",
-        navProjects: "Projects",
+        navProject: "Project",
         navSkills: "Skills",
+        navEdu: "Education",
         navContact: "Contact",
-        ctaContact: "Contact Me",
-        ctaEmail: "Send Email",
-        ctaPrint: "Print / Save PDF",
-        secEdu: "Education & Profile",
-        secProjects: "Projects",
-        secSkills: "Skills & Tools",
-        secContact: "Contact & References",
+        ctaWhatsapp: "WhatsApp Me",
+        ctaVcard: "Save Contact",
+        ctaShare: "Share Link",
+        ctaPrint: "Save PDF",
+        eyebrowProject: "Hands-On Experience",
+        titleProject: "E-Commerce Clothing Website",
+        personalTag: "Personal Project",
+        eyebrowSkills: "Interactive Toolkit",
+        titleSkills: "Skills & AI Fluency",
+        skillsHint: "Tap any skill below to see how it supports marketing, e-commerce, and productivity:",
+        eyebrowEdu: "Academic Background",
+        titleEdu: "Education & Languages",
+        courseHint: "Relevant Coursework (tap a course):",
+        langTitle: "Languages & Profile",
+        eyebrowContact: "Let's Connect",
+        titleContact: "Contact & References",
         copy: "Copy",
         copied: "Copied to clipboard!",
+        shared: "Link copied — ready to share!",
+        vcardSaved: "Contact card downloaded!",
         langBtn: "عربي",
-        footer: "© 2026 Mariam Tamer Ahmed — Business Administration"
+        inspectorLabel: "Selected Skill Insight",
+        footer: "© 2026 Mariam Tamer Ahmed — Business Administration • Innovation University"
       },
       ar: {
-        navEdu: "التعليم والبيانات",
-        navProjects: "المشاريع",
+        navProject: "المشروع",
         navSkills: "المهارات",
+        navEdu: "التعليم",
         navContact: "التواصل",
-        ctaContact: "تواصل معي",
-        ctaEmail: "إرسال إيميل",
-        ctaPrint: "طباعة / حفظ PDF",
-        secEdu: "التعليم والملف الشخصي",
-        secProjects: "المشاريع",
-        secSkills: "المهارات والأدوات",
-        secContact: "بيانات التواصل والمراجع",
+        ctaWhatsapp: "تواصل واتساب",
+        ctaVcard: "حفظ جهة الاتصال",
+        ctaShare: "مشاركة الرابط",
+        ctaPrint: "حفظ PDF",
+        eyebrowProject: "الخبرة العملية",
+        titleProject: "موقع تجارة إلكترونية للملابس",
+        personalTag: "مشروع شخصي",
+        eyebrowSkills: "مجموعة المهارات التفاعلية",
+        titleSkills: "المهارات وأدوات الذكاء الاصطناعي",
+        skillsHint: "اضغط على أي مهارة لعرض تفاصيل استخدامها في التسويق والتجارة الإلكترونية:",
+        eyebrowEdu: "الخلفية الأكاديمية",
+        titleEdu: "التعليم واللغات",
+        courseHint: "المقررات الدراسية (اضغط على أي مقرر):",
+        langTitle: "اللغات والبيانات الشخصية",
+        eyebrowContact: "تواصل مباشر",
+        titleContact: "بيانات التواصل والمراجع",
         copy: "نسخ",
         copied: "تم النسخ!",
+        shared: "تم نسخ الرابط للمشاركة!",
+        vcardSaved: "تم تنزيل بطاقة الاتصال!",
         langBtn: "EN",
-        footer: "© 2026 مريم تامر أحمد — إدارة الأعمال"
+        inspectorLabel: "تفاصيل المهارة المختارة",
+        footer: "© 2026 مريم تامر أحمد — إدارة الأعمال • جامعة الابتكار"
       }
     };
 
-    let currentLang = "en";
+    let lang = "en";
+    let activeStep = 0;
+    let activeSkillCat = "ALL";
+    let selectedSkillIdx = 0;
+    let selectedCourseIdx = 0;
+    let rotatorIdx = 0;
 
-    function showToast(msg) {
-      const toast = document.getElementById("toast");
-      toast.textContent = msg;
-      toast.classList.add("show");
-      clearTimeout(showToast._t);
-      showToast._t = setTimeout(() => toast.classList.remove("show"), 2000);
+    function toast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(toast._t);
+      toast._t = setTimeout(() => el.classList.remove("show"), 2100);
     }
 
-    function render() {
-      const data = PROFILE_DATA[currentLang];
-      const ui = UI_STRINGS[currentLang];
-      const html = document.documentElement;
-      html.lang = currentLang;
-      html.dir = currentLang === "ar" ? "rtl" : "ltr";
+    function renderAll() {
+      const d = DATA[lang];
+      const u = UI[lang];
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
 
-      document.getElementById("langToggle").textContent = ui.langBtn;
-      document.getElementById("navName").textContent = data.name;
-      document.getElementById("heroBadge").textContent = data.badge;
-      document.getElementById("heroName").textContent = data.name;
-      document.getElementById("heroTitle").textContent = data.title;
-      document.getElementById("heroSummary").textContent = data.summary;
-      document.getElementById("footerText").textContent = ui.footer;
-      document.getElementById("emailBtn").href = `mailto:${data.email}`;
-
-      document.getElementById("heroMeta").innerHTML = `
-        <span>📍 ${data.location}</span>
-        <a href="tel:${data.phone.replace(/\s+/g, "")}">📞 ${data.phone}</a>
-        <a href="mailto:${data.email}">✉️ ${data.email}</a>
-      `;
+      document.getElementById("langBtn").textContent = u.langBtn;
+      document.getElementById("navBrand").textContent = d.brand;
+      document.getElementById("statusText").textContent = d.status;
+      document.getElementById("heroName").textContent = d.name;
+      document.getElementById("heroSummary").textContent = d.summary;
+      document.getElementById("gpaLabel").textContent = d.gpaLabel;
+      document.getElementById("uniShort").textContent = d.uniShort;
+      document.getElementById("yearShort").textContent = d.yearShort;
+      document.getElementById("footerText").textContent = u.footer;
 
       document.querySelectorAll("[data-i18n]").forEach((el) => {
-        const key = el.getAttribute("data-i18n");
-        if (ui[key]) el.textContent = ui[key];
+        const k = el.getAttribute("data-i18n");
+        if (u[k]) el.textContent = u[k];
       });
 
-      document.getElementById("pillarsGrid").innerHTML = data.pillars
+      document.getElementById("rotatorWord").textContent = d.roles[rotatorIdx % d.roles.length];
+
+      document.getElementById("miniStats").innerHTML = d.miniStats
+        .map((s) => `<div class="mini-stat"><div class="mini-num">${s.num}</div><div class="mini-lbl">${s.lbl}</div></div>`)
+        .join("");
+
+      document.getElementById("quickMeta").innerHTML = d.quickMeta
+        .map((r) => `<div><span>${r.k}</span><strong>${r.v}</strong></div>`)
+        .join("");
+
+      renderProject();
+      renderSkills();
+      renderEducation();
+      renderContacts();
+    }
+
+    function renderProject() {
+      const d = DATA[lang];
+      const stepsEl = document.getElementById("projectSteps");
+      stepsEl.innerHTML = d.projectSteps
         .map(
-          (p) => `
-          <div class="pillar-card">
-            <div class="pillar-icon">${p.icon}</div>
-            <div class="pillar-title">${p.title}</div>
-            <div class="pillar-text">${p.text}</div>
+          (st, i) => `
+          <button type="button" class="step-btn ${i === activeStep ? "active" : ""}" data-step="${i}">
+            <span class="step-num">${st.step}</span>
+            <span>
+              <div style="font-weight:800;font-size:0.94rem;">${st.title}</div>
+              <div style="font-size:0.78rem;opacity:0.8;">${st.tag}</div>
+            </span>
+          </button>`
+        )
+        .join("");
+
+      stepsEl.querySelectorAll(".step-btn").forEach((b) => {
+        b.addEventListener("click", () => {
+          activeStep = Number(b.getAttribute("data-step"));
+          renderProject();
+        });
+      });
+
+      const cur = d.projectSteps[activeStep];
+      document.getElementById("projectStage").innerHTML = `
+        <div>
+          <span class="stage-badge">${cur.step} • ${cur.tag}</span>
+          <h3 class="stage-title">${cur.title}</h3>
+          <p class="stage-desc">${cur.desc}</p>
+        </div>
+        <div class="stage-tags">
+          ${cur.chips.map((c) => `<span class="tag-chip">${c}</span>`).join("")}
+        </div>
+      `;
+    }
+
+    function renderSkills() {
+      const d = DATA[lang];
+      const u = UI[lang];
+
+      const tabsEl = document.getElementById("skillTabs");
+      tabsEl.innerHTML = d.skillCategories
+        .map((c) => `<button type="button" class="tab-btn ${c.id === activeSkillCat ? "active" : ""}" data-cat="${c.id}">${c.label}</button>`)
+        .join("");
+
+      tabsEl.querySelectorAll(".tab-btn").forEach((b) => {
+        b.addEventListener("click", () => {
+          activeSkillCat = b.getAttribute("data-cat");
+          const firstMatch = d.skills.findIndex((s) => activeSkillCat === "ALL" || s.cat === activeSkillCat);
+          selectedSkillIdx = firstMatch >= 0 ? firstMatch : 0;
+          renderSkills();
+        });
+      });
+
+      const visible = d.skills
+        .map((s, idx) => ({ ...s, idx }))
+        .filter((s) => activeSkillCat === "ALL" || s.cat === activeSkillCat);
+
+      const chipsEl = document.getElementById("skillChips");
+      chipsEl.innerHTML = visible
+        .map(
+          (s) => `
+          <button type="button" class="skill-chip ${s.idx === selectedSkillIdx ? "selected" : ""}" data-idx="${s.idx}">
+            <span>${s.icon}</span>
+            <span>${s.name}</span>
+          </button>`
+        )
+        .join("");
+
+      chipsEl.querySelectorAll(".skill-chip").forEach((b) => {
+        b.addEventListener("click", () => {
+          selectedSkillIdx = Number(b.getAttribute("data-idx"));
+          renderSkills();
+        });
+      });
+
+      const sel = d.skills[selectedSkillIdx] || d.skills[0];
+      const catObj = d.skillCategories.find((c) => c.id === sel.cat);
+      document.getElementById("skillInspector").innerHTML = `
+        <div>
+          <div style="font-size:0.76rem;font-weight:800;color:var(--accent);text-transform:uppercase;letter-spacing:0.06em;">${u.inspectorLabel}</div>
+          <div style="font-size:2rem;margin:10px 0 4px;">${sel.icon}</div>
+          <h3 style="font-size:1.25rem;font-weight:800;">${sel.name}</h3>
+          <p style="color:var(--text-muted);font-size:0.94rem;margin-top:8px;">${sel.detail}</p>
+        </div>
+        <div style="padding-top:12px;border-top:1px dashed var(--border);font-size:0.82rem;font-weight:700;color:var(--primary);">
+          ${catObj ? catObj.label : ""}
+        </div>
+      `;
+    }
+
+    function renderEducation() {
+      const d = DATA[lang];
+      document.getElementById("eduDegree").textContent = d.edu.degree;
+      document.getElementById("eduSchool").textContent = d.edu.school;
+      document.getElementById("eduPeriod").textContent = d.edu.period;
+
+      const cg = document.getElementById("courseGrid");
+      cg.innerHTML = d.edu.courses
+        .map((c, i) => `<button type="button" class="course-btn ${i === selectedCourseIdx ? "active" : ""}" data-ci="${i}">${c.name}</button>`)
+        .join("");
+
+      cg.querySelectorAll(".course-btn").forEach((b) => {
+        b.addEventListener("click", () => {
+          selectedCourseIdx = Number(b.getAttribute("data-ci"));
+          renderEducation();
+        });
+      });
+
+      document.getElementById("courseNote").textContent = d.edu.courses[selectedCourseIdx].note;
+
+      document.getElementById("langBars").innerHTML = d.languages
+        .map(
+          (l) => `
+          <div>
+            <div class="lang-bar-head"><span>${l.name}</span><span style="color:var(--primary);">${l.level}</span></div>
+            <div class="bar-track"><div class="bar-fill" style="width:${l.pct}%;"></div></div>
           </div>`
         )
         .join("");
 
-      document.getElementById("educationCard").innerHTML = `
-        <h3 style="margin-bottom: 12px; font-size: 1.12rem;">${data.education.heading}</h3>
-        <div class="edu-degree">${data.education.degree}</div>
-        <div class="edu-school">${data.education.institution}</div>
-        <div class="edu-badges">
-          <span class="badge badge-accent">${data.education.gpa}</span>
-          <span class="badge">${data.education.period}</span>
-        </div>
-        <div style="font-size: 0.88rem; font-weight: 700; color: var(--text-muted); margin-bottom: 8px;">${data.education.courseworkLabel}</div>
-        <div class="skills-wrap">
-          ${data.education.coursework.map((c) => `<span class="skill-pill">${c}</span>`).join("")}
-        </div>
-      `;
-
-      document.getElementById("personalCard").innerHTML = `
-        <h3 style="margin-bottom: 14px; font-size: 1.12rem;">${data.personal.heading}</h3>
-        <ul class="info-list">
-          ${data.personal.rows
-            .map((r) => `<li><span class="info-key">${r.key}</span><span class="info-val">${r.val}</span></li>`)
-            .join("")}
-        </ul>
-      `;
-
-      document.getElementById("projectsWrap").innerHTML = `
-        <article class="project-featured">
-          <div class="project-top">
-            <h3 class="project-name">${data.project.title}</h3>
-            <span class="project-type">${data.project.type}</span>
-          </div>
-          <ul class="project-bullets">
-            ${data.project.bullets.map((b) => `<li>${b}</li>`).join("")}
-          </ul>
-        </article>
-      `;
-
-      document.getElementById("skillsGrid").innerHTML = data.skillGroups
-        .map(
-          (g) => `
-          <div class="card">
-            <h3 class="skill-card-title">${g.icon} ${g.title}</h3>
-            <p class="skill-note">${g.note}</p>
-            <div class="skills-wrap">
-              ${g.items.map((item) => `<span class="skill-pill">${item}</span>`).join("")}
-            </div>
-          </div>`
-        )
+      document.getElementById("profileFacts").innerHTML = d.profileFacts
+        .map((f) => `<div><span>${f.k}</span><strong>${f.v}</strong></div>`)
         .join("");
+    }
 
-      document.getElementById("contactGrid").innerHTML = data.contact
+    function renderContacts() {
+      const d = DATA[lang];
+      const u = UI[lang];
+      const wrap = document.getElementById("contactCards");
+      wrap.innerHTML = d.contacts
         .map((c) => {
-          const valHtml = c.href
+          const val = c.href
             ? `<a class="contact-val" href="${c.href}">${c.value}</a>`
             : `<div class="contact-val">${c.value}</div>`;
-          const action = c.copyable
-            ? `<button class="icon-btn copy-btn" type="button" data-copy="${c.value}">${ui.copy}</button>`
+          const btn = c.copy
+            ? `<button class="pill-btn copy-btn" type="button" data-copy="${c.value}">${u.copy}</button>`
             : "";
           return `
-            <div class="contact-item">
+            <div class="contact-card">
               <div>
-                <div class="contact-label">${c.label}</div>
-                ${valHtml}
+                <div class="contact-lbl">${c.label}</div>
+                ${val}
               </div>
-              ${action}
+              ${btn}
             </div>`;
         })
         .join("");
 
-      document.querySelectorAll(".copy-btn").forEach((btn) => {
-        btn.addEventListener("click", async () => {
-          const val = btn.getAttribute("data-copy");
-          try {
-            await navigator.clipboard.writeText(val);
-          } catch {}
-          showToast(ui.copied);
+      wrap.querySelectorAll(".copy-btn").forEach((b) => {
+        b.addEventListener("click", async () => {
+          try { await navigator.clipboard.writeText(b.getAttribute("data-copy")); } catch {}
+          toast(u.copied);
         });
       });
     }
 
-    document.getElementById("langToggle").addEventListener("click", () => {
-      currentLang = currentLang === "en" ? "ar" : "en";
-      render();
+    // Event bindings
+    document.getElementById("langBtn").addEventListener("click", () => {
+      lang = lang === "en" ? "ar" : "en";
+      renderAll();
     });
 
-    document.getElementById("themeToggle").addEventListener("click", () => {
+    document.getElementById("themeBtn").addEventListener("click", () => {
       const root = document.documentElement;
       const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
       root.setAttribute("data-theme", next);
-      document.getElementById("themeToggle").textContent = next === "dark" ? "☀️" : "🌙";
+      document.getElementById("themeBtn").textContent = next === "dark" ? "☀️" : "🌙";
     });
 
-    document.getElementById("menuToggle").addEventListener("click", () => {
+    document.getElementById("menuBtn").addEventListener("click", () => {
       document.getElementById("navLinks").classList.toggle("open");
     });
 
-    document.querySelectorAll(".nav-links a").forEach((link) => {
-      link.addEventListener("click", () => {
-        document.getElementById("navLinks").classList.remove("open");
-      });
+    document.querySelectorAll(".nav-links a").forEach((a) => {
+      a.addEventListener("click", () => document.getElementById("navLinks").classList.remove("open"));
     });
 
     document.getElementById("printBtn").addEventListener("click", () => window.print());
 
-    render();
+    document.getElementById("shareBtn").addEventListener("click", async () => {
+      const url = window.location.href;
+      if (navigator.share) {
+        try {
+          await navigator.share({ title: DATA[lang].name, url });
+          return;
+        } catch {}
+      }
+      try { await navigator.clipboard.writeText(url); } catch {}
+      toast(UI[lang].shared);
+    });
+
+    document.getElementById("vcardBtn").addEventListener("click", () => {
+      const vcf = [
+        "BEGIN:VCARD",
+        "VERSION:3.0",
+        "N:Ahmed;Mariam;Tamer;;",
+        "FN:Mariam Tamer Ahmed",
+        "TITLE:Business Administration Student",
+        "ORG:Innovation University",
+        "TEL;TYPE=CELL:+201000941068",
+        "EMAIL;TYPE=INTERNET:mariam.ahmed.25050059@iu.edu.eg",
+        "ADR;TYPE=HOME:;;Belbeis;Sharqia;;Egypt",
+        "END:VCARD"
+      ].join("\n");
+      const blob = new Blob([vcf], { type: "text/vcard;charset=utf-8" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "Mariam_Tamer_Ahmed.vcf";
+      a.click();
+      URL.revokeObjectURL(a.href);
+      toast(UI[lang].vcardSaved);
+    });
+
+    // Role rotator
+    setInterval(() => {
+      const el = document.getElementById("rotatorWord");
+      el.classList.add("fade");
+      setTimeout(() => {
+        rotatorIdx++;
+        el.textContent = DATA[lang].roles[rotatorIdx % DATA[lang].roles.length];
+        el.classList.remove("fade");
+      }, 240);
+    }, 2800);
+
+    // Scroll progress & active nav spy
+    window.addEventListener("scroll", () => {
+      const doc = document.documentElement;
+      const pct = (doc.scrollTop / (doc.scrollHeight - doc.clientHeight)) * 100;
+      document.getElementById("scrollProgress").style.width = `${Math.min(100, Math.max(0, pct))}%`;
+    });
+
+    // Reveal animations
+    const observer = new IntersectionObserver(
+      (entries) => entries.forEach((e) => e.isIntersecting && e.target.classList.add("visible")),
+      { threshold: 0.12 }
+    );
+    document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
+
+    // Animate GPA Ring (2.90 / 4.0 = 72.5%)
+    requestAnimationFrame(() => {
+      setTimeout(() => {
+        const circumference = 2 * Math.PI * 30;
+        const offset = circumference * (1 - 2.9 / 4.0);
+        document.getElementById("gpaRing").style.strokeDashoffset = offset.toFixed(1);
+      }, 250);
+    });
+
+    renderAll();
   </script>
 </body>
 </html>
